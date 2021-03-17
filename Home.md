@@ -10,3 +10,5 @@ https://github.com/margaret-scheers/soap-course-management/commit/9a35f0dd5e955b
 Define course details as a schema so it can be reused and then use it in the response. https://github.com/margaret-scheers/soap-course-management/commit/7f4b88f38ac5ea2bf9470a85e26b84650e9c345d
 
 use xs namespace and use / at end of empty elements. https://github.com/margaret-scheers/soap-course-management/commit/69ce6d638b86e2ba48e5e0ed817c7c6c34fe0757
+
+finish setting up for SOAP requests.  https://github.com/margaret-scheers/soap-course-management/commit/a58f06c2cccdeaed22027590b8755cb26d873a1c
