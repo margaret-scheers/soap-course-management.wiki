@@ -6,3 +6,5 @@ https://github.com/margaret-scheers/soap-course-management/commit/bc31904505e609
 Create xsd for request to define what the request will look like. You might provide this to a client.
 I generated it from the example request but then cleared it out to match the video. 
 https://github.com/margaret-scheers/soap-course-management/commit/9a35f0dd5e955b63b51ef1f9d6e765317ee8669d
+
+Define course details as a schema so it can be reused and then use it in the response. https://github.com/margaret-scheers/soap-course-management/commit/7f4b88f38ac5ea2bf9470a85e26b84650e9c345d
